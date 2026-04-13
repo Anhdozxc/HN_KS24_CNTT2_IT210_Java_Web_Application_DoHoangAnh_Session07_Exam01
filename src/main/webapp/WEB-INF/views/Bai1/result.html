@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Kết quả cập nhật</title>
+</head>
+<body>
+<h2>Kết quả bind dữ liệu (<span th:text="${source}">nguồn</span>)</h2>
+
+<ul>
+    <li>Tên cửa hàng: <strong th:text="${profile.name}">---</strong></li>
+    <li>Số điện thoại: <strong th:text="${profile.phone}">---</strong></li>
+    <li>Đang mở cửa: <strong th:text="${profile.active}">false</strong></li>
+</ul>
+
+<p>
+    <a th:href="@{/bai1/profile/html}">Form HTML thuần</a> |
+    <a th:href="@{/bai1/profile/thymeleaf}">Form Thymeleaf</a>
+</p>
+</body>
+</html>
+

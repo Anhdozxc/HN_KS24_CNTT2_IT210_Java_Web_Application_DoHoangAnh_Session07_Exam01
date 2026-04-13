@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 1 - Form HTML thuần</title>
+</head>
+<body>
+<h2>Bài 1 - Cập nhật thông tin nhà hàng (HTML thuần)</h2>
+
+<form action="/bai1/profile/update-html" method="post">
+    <div>
+        <label for="name">Tên cửa hàng:</label>
+        <input id="name" type="text" name="name" placeholder="Nhập tên cửa hàng" />
+    </div>
+
+    <div>
+        <label for="phone">Số điện thoại:</label>
+        <input id="phone" type="text" name="phone" placeholder="Nhập số điện thoại" />
+    </div>
+
+    <div>
+        <label for="active">Đang mở cửa:</label>
+        <!-- Dùng field marker _active để Spring hiểu unchecked = false -->
+        <input type="hidden" name="_active" value="on" />
+        <input id="active" type="checkbox" name="active" value="true" />
+    </div>
+
+    <button type="submit">Lưu thông tin</button>
+</form>
+
+<p><a href="/bai1/profile/thymeleaf">Chuyển sang bản Thymeleaf</a></p>
+</body>
+</html>
+

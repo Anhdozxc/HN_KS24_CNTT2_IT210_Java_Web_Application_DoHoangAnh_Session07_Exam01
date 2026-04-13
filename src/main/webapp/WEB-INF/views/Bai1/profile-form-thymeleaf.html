@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 1 - Form Thymeleaf</title>
+</head>
+<body>
+<h2>Bài 1 - Cập nhật thông tin nhà hàng (Thymeleaf)</h2>
+
+<form th:action="@{/bai1/profile/update-thymeleaf}" th:object="${restaurantProfile}" method="post">
+    <div>
+        <label for="name">Tên cửa hàng:</label>
+        <input id="name" type="text" th:field="*{name}" placeholder="Mời bạn nhập tên cửa hàng" />
+    </div>
+
+    <div>
+        <label for="phone">Số điện thoại:</label>
+        <input id="phone" type="text" th:field="*{phone}" placeholder="Mời bạn nhập số điện thoại" />
+    </div>
+
+    <div>
+        <label for="active">Đang mở cửa:</label>
+        <!-- th:field tự sinh hidden marker giúp bind boolean đúng khi bỏ check -->
+        <input id="active" type="checkbox" th:field="*{active}" />
+    </div>
+
+    <button type="submit">Lưu thông tin</button>
+</form>
+
+<p><a th:href="@{/bai1/profile/html}">Chuyển sang bản HTML thuần</a></p>
+</body>
+</html>
+
